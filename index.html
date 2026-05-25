@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Birthday Rage Parkour: Intan Saravina</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <div class="game-device" id="gameDevice">
+      <canvas id="gameCanvas" width="960" height="540" aria-label="Birthday Rage Parkour game"></canvas>
+
+      <section class="top-hud" aria-live="polite">
+        <div class="hud-left">
+          <div class="player-strip">
+            <span class="hud-name">Intan Saravina</span>
+            <button class="cheat-button" id="cheatButton" type="button" aria-label="Buka cheat code">CHEAT</button>
+          </div>
+          <span class="hud-quest" id="hudQuest">Rage Parkour</span>
+        </div>
+        <div class="hud-center">
+          <span class="coin-icon" aria-hidden="true"></span>
+          <strong id="coinText">00</strong>
+        </div>
+        <div class="hud-right" id="dreamText">DEATHS 00</div>
+      </section>
+
+      <section class="progress-strip">
+        <span id="photoText">CP 0/10</span>
+        <div class="xp-track"><div class="xp-fill" id="xpFill"></div></div>
+        <button class="sound-button" id="soundButton" type="button" aria-label="Toggle sound">SFX</button>
+      </section>
+
+      <section class="quest-box" id="questBox">
+        <h1 id="questTitle">Birthday Rage Parkour</h1>
+        <p id="questCopy">Hadiah ulang tahun Intan: parkour kado, lilin, dan kue finish.</p>
+      </section>
+
+      <section class="controls" id="controls">
+        <div class="analog" id="analog" aria-label="Analog control">
+          <div class="analog-knob" id="analogKnob"></div>
+        </div>
+        <button class="round-button jump" id="jumpButton" type="button">JUMP</button>
+        <button class="round-button action" id="actionButton" type="button">DASH</button>
+      </section>
+
+      <section class="overlay show" id="overlay"></section>
+      <div class="toast-layer" id="toastLayer"></div>
+      <div class="confetti-layer" id="confettiLayer"></div>
+
+      <audio id="bgm" src="assets/audio/bgm.mp3" loop preload="auto"></audio>
+      <audio id="sfxJump" src="assets/audio/jump.mp3" preload="auto"></audio>
+      <audio id="sfxCoin" src="assets/audio/coin.mp3" preload="auto"></audio>
+      <audio id="sfxHit" src="assets/audio/hit.mp3" preload="auto"></audio>
+      <audio id="sfxSuccess" src="assets/audio/success.mp3" preload="auto"></audio>
+    </div>
+  </main>
+  <script src="script.js?v=photo-banners" defer></script>
+</body>
+</html>
